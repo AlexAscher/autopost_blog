@@ -1,0 +1,25 @@
+{
+  "name": "autopost-blog-whatsapp",
+  "version": "0.1.0",
+  "description": "A small tool to send randomized messages from Google Sheets using whatsapp-web.js",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "generate-sample": "node scripts/generate-sample-xlsx.js",
+    "test-dry-run": "node src/index.js --local-xlsx sample.xlsx --dry-run",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": ["whatsapp", "whatsapp-web.js", "google-sheets", "autopost"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.5.1",
+    "commander": "^11.0.0",
+    "dotenv": "^16.3.1",
+    "googleapis": "^131.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "node-cron": "^3.0.2",
+    "whatsapp-web.js": "^1.22.0",
+    "xlsx": "^0.18.5"
+  }
+}
